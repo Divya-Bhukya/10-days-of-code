@@ -1,0 +1,38 @@
+.parent {
+    border: 1px solid red;
+    display:flex;
+    gap:3px;
+    justify-content: center;
+}
+.child {
+background-color: blue;
+height: 200px;
+width: 200px;
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  background-color: lightblue;
+  align-items: center;
+}
+.logo img {
+  width: 50px;
+  height: 50px;
+}
+.navlinks {
+  padding: 10px;
+}
+.navlinks a {
+  text-decoration: none;
+  margin: 3px;
+}
+.navlinks a:hover {
+  color: red;
+}
+.navlinks a:active {
+  color: brown;
+}
+.about{
+  display: flex;
+  justify-content: space-between;
+}
